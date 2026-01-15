@@ -1,0 +1,14 @@
+{
+  "name": "erp-ecommerce",
+  "version": "1.0.0",
+  "description": "ERP-based E-Commerce Platform with React",
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "install:all": "cd client && npm install"
+  },
+  "keywords": ["erp", "ecommerce", "react", "tailwindcss", "vite"],
+  "author": "",
+  "license": "MIT"
+}
