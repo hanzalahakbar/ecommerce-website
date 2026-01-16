@@ -58,7 +58,6 @@ A modern, full-featured ERP-integrated e-commerce web application built with Rea
 
 2. **Install dependencies**
    ```bash
-   cd client
    npm install
    ```
 
@@ -88,64 +87,63 @@ A modern, full-featured ERP-integrated e-commerce web application built with Rea
 
 ```
 ecommerce-website/
-├── client/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── common/          # Reusable UI components
-│   │   │   │   ├── Button.jsx
-│   │   │   │   ├── Input.jsx
-│   │   │   │   ├── Card.jsx
-│   │   │   │   ├── Modal.jsx
-│   │   │   │   ├── Table.jsx
-│   │   │   │   ├── Badge.jsx
-│   │   │   │   ├── Select.jsx
-│   │   │   │   ├── Pagination.jsx
-│   │   │   │   └── Loader.jsx
-│   │   │   ├── layout/          # Layout components
-│   │   │   │   ├── AdminLayout.jsx
-│   │   │   │   ├── CustomerLayout.jsx
-│   │   │   │   ├── Sidebar.jsx
-│   │   │   │   └── Navbar.jsx
-│   │   │   └── features/        # Feature components
-│   │   │       ├── ProductCard.jsx
-│   │   │       ├── CartItem.jsx
-│   │   │       ├── StatsCard.jsx
-│   │   │       └── Charts.jsx
-│   │   ├── pages/
-│   │   │   ├── admin/           # Admin ERP pages
-│   │   │   │   ├── Dashboard.jsx
-│   │   │   │   ├── Products.jsx
-│   │   │   │   ├── Inventory.jsx
-│   │   │   │   ├── Orders.jsx
-│   │   │   │   ├── Customers.jsx
-│   │   │   │   └── Analytics.jsx
-│   │   │   ├── customer/        # Customer pages
-│   │   │   │   ├── Home.jsx
-│   │   │   │   ├── Shop.jsx
-│   │   │   │   ├── ProductDetail.jsx
-│   │   │   │   ├── Cart.jsx
-│   │   │   │   ├── Checkout.jsx
-│   │   │   │   └── OrderHistory.jsx
-│   │   │   └── auth/            # Authentication pages
-│   │   │       ├── Login.jsx
-│   │   │       └── Register.jsx
-│   │   ├── context/             # React Context
-│   │   │   ├── AuthContext.jsx
-│   │   │   └── CartContext.jsx
-│   │   ├── data/                # Mock data
-│   │   │   └── mockData.js
-│   │   ├── utils/               # Utility functions
-│   │   │   └── helpers.js
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── index.html
-│   ├── vite.config.js
-│   ├── tailwind.config.js
-│   └── package.json
-├── .claude/                     # Claude Code skills
-│   └── skills/
-├── CLAUDE.md                    # Project guidelines
+├── src/
+│   ├── components/
+│   │   ├── common/          # Reusable UI components
+│   │   │   ├── Button.jsx
+│   │   │   ├── Input.jsx
+│   │   │   ├── Card.jsx
+│   │   │   ├── Modal.jsx
+│   │   │   ├── Table.jsx
+│   │   │   ├── Badge.jsx
+│   │   │   ├── Select.jsx
+│   │   │   ├── Pagination.jsx
+│   │   │   └── Loader.jsx
+│   │   ├── layout/          # Layout components
+│   │   │   ├── AdminLayout.jsx
+│   │   │   ├── CustomerLayout.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   └── Navbar.jsx
+│   │   └── features/        # Feature components
+│   │       ├── ProductCard.jsx
+│   │       ├── CartItem.jsx
+│   │       ├── StatsCard.jsx
+│   │       └── Charts.jsx
+│   ├── pages/
+│   │   ├── admin/           # Admin dashboard pages
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Products.jsx
+│   │   │   ├── Inventory.jsx
+│   │   │   ├── Orders.jsx
+│   │   │   ├── Customers.jsx
+│   │   │   └── Analytics.jsx
+│   │   ├── customer/        # Customer pages
+│   │   │   ├── Home.jsx
+│   │   │   ├── Shop.jsx
+│   │   │   ├── ProductDetail.jsx
+│   │   │   ├── Cart.jsx
+│   │   │   ├── Checkout.jsx
+│   │   │   └── OrderHistory.jsx
+│   │   └── auth/            # Authentication pages
+│   │       ├── Login.jsx
+│   │       └── Register.jsx
+│   ├── context/             # React Context
+│   │   ├── AuthContext.jsx
+│   │   └── CartContext.jsx
+│   ├── data/                # Mock data
+│   │   └── mockData.js
+│   ├── utils/               # Utility functions
+│   │   └── helpers.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── public/                  # Static assets
+├── index.html
+├── vite.config.js
+├── tailwind.config.js
+├── package.json
+├── .claude/                 # Claude Code skills
+├── CLAUDE.md                # Project guidelines
 └── README.md
 ```
 
